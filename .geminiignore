@@ -1,0 +1,12 @@
+.env
+.env.*
+.tokens/
+secrets/
+credentials*.json
+oauth*.json
+google-oauth-token.json
+node_modules/
+dist/
+build/
+coverage/
+*.log

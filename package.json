@@ -1,0 +1,9 @@
+{
+  "name": "lds-ai-automation-starter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Starter BYOK para automações e skills com IA sem segredos no Git.",
+  "scripts": {
+    "validate": "node scripts/validate-no-secrets.mjs && node scripts/validate-manifest.mjs templates/manifest-template.json"
+  }
+}

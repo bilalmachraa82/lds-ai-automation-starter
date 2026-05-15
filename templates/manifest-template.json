@@ -1,0 +1,23 @@
+{
+  "automation": "nome-da-automacao",
+  "created_at": "2026-05-15",
+  "owner": "exemplo_owner_humano",
+  "source": {
+    "type": "email | transcript | document | form | other",
+    "description": "descrever fonte sem dados sensiveis"
+  },
+  "tooling": {
+    "assistant": "claude-code | codex | gemini-cli | copilot | chatgpt | antigravity | other",
+    "auth_mode": "login-local | api-key | oauth | unknown"
+  },
+  "validation": {
+    "decision": "review",
+    "checked_for_secrets": true,
+    "checked_against_source": true,
+    "human_reviewer": "exemplo_revisor"
+  },
+  "risks": [
+    "risco principal"
+  ],
+  "notes": "o que falta rever antes de publicar"
+}

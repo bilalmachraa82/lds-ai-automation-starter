@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(.env)",
+      "Read(.env.*)",
+      "Read(.tokens/**)",
+      "Read(secrets/**)",
+      "Read(*credentials*.json)",
+      "Read(*oauth*.json)",
+      "Bash(cat .env*)",
+      "Bash(printenv)",
+      "Bash(env)"
+    ],
+    "allow": [
+      "Bash(npm run validate)",
+      "Bash(node scripts/validate-no-secrets.mjs)",
+      "Bash(node scripts/validate-manifest.mjs:*)",
+      "Bash(ls:*)",
+      "Bash(rg:*)"
+    ]
+  }
+}
